@@ -1,0 +1,14 @@
+# Video assets (hosted on Netlify)
+*.mp4
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
